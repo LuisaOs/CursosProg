@@ -9,7 +9,13 @@
 //*        Ctrl + Shift + Z
 //*
 
+function deshacer() {
+    console.log('Deshacer');
+}
 
+function rehacer() {
+    console.log('Rehacer');
+}
 //! Demo
 // function holaMundo() {
 //     return 'Saludos a todos!';
